@@ -73,6 +73,7 @@
 | [MPMV](https://gitcode.com/LLLAAAAA/MPMV) | 一个离线 HTML 做完歌词打轴、播放器画面与视频导出　*前端工具* |
 | [shijing](https://gitcode.com/LLLAAAAA/shijing) | 诗经与四书：语料清洗 · 字频词频 · 上古音韵脚分析　*文本分析* |
 | [PowerToggle](https://gitcode.com/LLLAAAAA/PowerToggle) | 电源与性能模式切换　*系统工具* |
+| [RevolutionLA.github.io](https://gitcode.com/LLLAAAAA/RevolutionLA.github.io) | 本主页的源码：单页 + 项目索引，零框架零构建　*基础设施* |
 
 ---
 
