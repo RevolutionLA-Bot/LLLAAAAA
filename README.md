@@ -31,7 +31,7 @@
 
 <table>
 <tr style="background:none">
-<td width="50%" valign="top" style="border:0;background:none;padding:0 30px 26px 0">
+<td width="50%" valign="top" style="border:0;background:none;vertical-align:top;padding:0 30px 26px 0">
 <div style="border-left:2px solid #2FA97A;padding-left:14px">
 <div style="font-size:10px;letter-spacing:3px;opacity:.45">DSH PLUGIN</div>
 <div style="margin-top:6px;font-size:16px;font-weight:700">dsh-dream-skin</div>
@@ -39,25 +39,25 @@
 <div style="margin-top:8px;font-size:12px"><a href="https://gitcode.com/LLLAAAAA/dsh-dream-skin" style="color:inherit;text-decoration:none;opacity:.72">开源仓库 →</a></div>
 </div>
 </td>
-<td width="50%" valign="top" style="border:0;background:none;padding:0 0 26px 30px">
+<td width="50%" valign="top" style="border:0;background:none;vertical-align:top;padding:0 0 26px 30px">
 <div style="border-left:2px solid #2FA97A;padding-left:14px">
 <div style="font-size:10px;letter-spacing:3px;opacity:.45">ASCEND</div>
 <div style="margin-top:6px;font-size:16px;font-weight:700">AscendMate</div>
-<div style="margin-top:6px;font-size:12.8px;opacity:.72">昇腾资料散在十几个站点，讲能力，不讲从哪一步开始。手册按部署场景重排成一条能走完的路，另配助手 Skill 直接登机器排障。不做 API 全集。</div>
+<div style="margin-top:6px;font-size:12.8px;opacity:.72">昇腾资料散在十几个站点，讲能力，不讲从哪一步开始。手册重排成一条能走完的路，另配助手 Skill 直接登机器排障。不做 API 全集。</div>
 <div style="margin-top:8px;font-size:12px"><a href="https://gitcode.com/LLLAAAAA/AscendMate" style="color:inherit;text-decoration:none;opacity:.72">开源仓库 →</a></div>
 </div>
 </td>
 </tr>
 <tr style="background:none">
-<td width="50%" valign="top" style="border:0;background:none;padding:0 30px 0 0">
+<td width="50%" valign="top" style="border:0;background:none;vertical-align:top;padding:0 30px 0 0">
 <div style="border-left:2px solid #2FA97A;padding-left:14px">
 <div style="font-size:10px;letter-spacing:3px;opacity:.45">LOCAL AI</div>
 <div style="margin-top:6px;font-size:16px;font-weight:700">YuE2-Music-Workbench</div>
-<div style="margin-top:6px;font-size:12.8px;opacity:.72">云端一分钟出歌，代价是歌、额度和模型都不归你。写词、写曲、演唱、逐字歌词全搬回本地，显卡跑得动跑显卡，跑不动退 CPU。慢一点，东西是自己的。</div>
+<div style="margin-top:6px;font-size:12.8px;opacity:.72">云端一分钟出歌，代价是歌和模型都不归你。写词、写曲、演唱、逐字歌词全搬回本地，跑不动就退 CPU。慢一点，东西是自己的。</div>
 <div style="margin-top:8px;font-size:12px"><a href="https://gitcode.com/LLLAAAAA/YuE2-Music-Workbench" style="color:inherit;text-decoration:none;opacity:.72">开源仓库 →</a></div>
 </div>
 </td>
-<td width="50%" valign="top" style="border:0;background:none;padding:0 0 0 30px">
+<td width="50%" valign="top" style="border:0;background:none;vertical-align:top;padding:0 0 0 30px">
 <div style="border-left:2px solid #2FA97A;padding-left:14px">
 <div style="font-size:10px;letter-spacing:3px;opacity:.45">OPEN HARDWARE</div>
 <div style="margin-top:6px;font-size:16px;font-weight:700">OpenKidCar</div>
