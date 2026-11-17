@@ -1,4 +1,4 @@
-<img src="https://gitcode.com/LLLAAAAA/LLLAAAAA/blob/main/assets/banner.svg?raw=true&v=3" width="100%" alt="刘昂 · RevolutionLA — AI / 硬件 / 云">
+<img src="https://gitcode.com/LLLAAAAA/LLLAAAAA/blob/main/assets/banner.svg?raw=true&v=4" width="100%" alt="刘昂 · RevolutionLA — AI / 硬件 / 云">
 
 <br>
 
@@ -63,13 +63,13 @@
 <div style="margin:22px 0 4px;font-size:10px;letter-spacing:3.2px;color:#94A0AE">其余 7 个仓库</div>
 
 <table>
-<tr style="background:none"><td style="border:0;padding:8px 0;font-size:13px;white-space:nowrap"><a href="https://gitcode.com/LLLAAAAA/adversarial-review" style="color:#1B2430;text-decoration:none">adversarial-review</a></td><td style="border:0;padding:8px 0 8px 22px;font-size:12.5px;color:#5B6675">三方对抗式代码评审 Skill：敌意审查 → 独立审计 → 中立裁定</td></tr>
-<tr style="background:none"><td style="border:0;padding:8px 0;font-size:13px;white-space:nowrap"><a href="https://gitcode.com/LLLAAAAA/ascend-assistant" style="color:#1B2430;text-decoration:none">ascend-assistant</a></td><td style="border:0;padding:8px 0 8px 22px;font-size:12.5px;color:#5B6675">用 AI 操作、查询、排障昇腾智算服务器，与 AscendMate 联动</td></tr>
-<tr style="background:none"><td style="border:0;padding:8px 0;font-size:13px;white-space:nowrap"><a href="https://gitcode.com/LLLAAAAA/awesome-YuE" style="color:#1B2430;text-decoration:none">awesome-YuE</a></td><td style="border:0;padding:8px 0 8px 22px;font-size:12.5px;color:#5B6675">YuE / YuE2 生态精选清单，中英双语</td></tr>
-<tr style="background:none"><td style="border:0;padding:8px 0;font-size:13px;white-space:nowrap"><a href="https://gitcode.com/LLLAAAAA/call-recording-archive" style="color:#1B2430;text-decoration:none">call-recording-archive</a></td><td style="border:0;padding:8px 0 8px 22px;font-size:12.5px;color:#5B6675">通话录音档案：全文检索 · 关系图谱 · 音色导出，音频不出本机</td></tr>
-<tr style="background:none"><td style="border:0;padding:8px 0;font-size:13px;white-space:nowrap"><a href="https://gitcode.com/LLLAAAAA/MPMV" style="color:#1B2430;text-decoration:none">MPMV</a></td><td style="border:0;padding:8px 0 8px 22px;font-size:12.5px;color:#5B6675">一个离线 HTML 做完歌词打轴、播放器画面与视频导出</td></tr>
-<tr style="background:none"><td style="border:0;padding:8px 0;font-size:13px;white-space:nowrap"><a href="https://gitcode.com/LLLAAAAA/shijing" style="color:#1B2430;text-decoration:none">shijing</a></td><td style="border:0;padding:8px 0 8px 22px;font-size:12.5px;color:#5B6675">诗经与四书：语料清洗 · 字频词频 · 上古音韵脚分析</td></tr>
-<tr style="background:none"><td style="border:0;padding:8px 0;font-size:13px;white-space:nowrap"><a href="https://gitcode.com/LLLAAAAA/PowerToggle" style="color:#1B2430;text-decoration:none">PowerToggle</a></td><td style="border:0;padding:8px 0 8px 22px;font-size:12.5px;color:#5B6675">电源与性能模式切换</td></tr>
+<tr style="background:none"><td style="border:0;background:none;padding:8px 0;font-size:13px;white-space:nowrap"><a href="https://gitcode.com/LLLAAAAA/adversarial-review" style="color:#1B2430;text-decoration:none">adversarial-review</a></td><td style="border:0;background:none;padding:8px 0 8px 22px;font-size:12.5px;color:#5B6675">三方对抗式代码评审 Skill：敌意审查 → 独立审计 → 中立裁定</td></tr>
+<tr style="background:none"><td style="border:0;background:none;padding:8px 0;font-size:13px;white-space:nowrap"><a href="https://gitcode.com/LLLAAAAA/ascend-assistant" style="color:#1B2430;text-decoration:none">ascend-assistant</a></td><td style="border:0;background:none;padding:8px 0 8px 22px;font-size:12.5px;color:#5B6675">用 AI 操作、查询、排障昇腾智算服务器，与 AscendMate 联动</td></tr>
+<tr style="background:none"><td style="border:0;background:none;padding:8px 0;font-size:13px;white-space:nowrap"><a href="https://gitcode.com/LLLAAAAA/awesome-YuE" style="color:#1B2430;text-decoration:none">awesome-YuE</a></td><td style="border:0;background:none;padding:8px 0 8px 22px;font-size:12.5px;color:#5B6675">YuE / YuE2 生态精选清单，中英双语</td></tr>
+<tr style="background:none"><td style="border:0;background:none;padding:8px 0;font-size:13px;white-space:nowrap"><a href="https://gitcode.com/LLLAAAAA/call-recording-archive" style="color:#1B2430;text-decoration:none">call-recording-archive</a></td><td style="border:0;background:none;padding:8px 0 8px 22px;font-size:12.5px;color:#5B6675">通话录音档案：全文检索 · 关系图谱 · 音色导出，音频不出本机</td></tr>
+<tr style="background:none"><td style="border:0;background:none;padding:8px 0;font-size:13px;white-space:nowrap"><a href="https://gitcode.com/LLLAAAAA/MPMV" style="color:#1B2430;text-decoration:none">MPMV</a></td><td style="border:0;background:none;padding:8px 0 8px 22px;font-size:12.5px;color:#5B6675">一个离线 HTML 做完歌词打轴、播放器画面与视频导出</td></tr>
+<tr style="background:none"><td style="border:0;background:none;padding:8px 0;font-size:13px;white-space:nowrap"><a href="https://gitcode.com/LLLAAAAA/shijing" style="color:#1B2430;text-decoration:none">shijing</a></td><td style="border:0;background:none;padding:8px 0 8px 22px;font-size:12.5px;color:#5B6675">诗经与四书：语料清洗 · 字频词频 · 上古音韵脚分析</td></tr>
+<tr style="background:none"><td style="border:0;background:none;padding:8px 0;font-size:13px;white-space:nowrap"><a href="https://gitcode.com/LLLAAAAA/PowerToggle" style="color:#1B2430;text-decoration:none">PowerToggle</a></td><td style="border:0;background:none;padding:8px 0 8px 22px;font-size:12.5px;color:#5B6675">电源与性能模式切换</td></tr>
 </table>
 
 ---
@@ -79,10 +79,10 @@
 ### 能力
 
 <table>
-<tr style="background:none"><td style="border:0;padding:7px 0;font-size:12.5px;white-space:nowrap;color:#94A0AE">AI · ML</td><td style="border:0;padding:7px 0 7px 22px;font-size:13px;color:#3D4854">模型训练与部署调优 · 多模态 · Agent 工程</td></tr>
-<tr style="background:none"><td style="border:0;padding:7px 0;font-size:12.5px;white-space:nowrap;color:#94A0AE">硬件</td><td style="border:0;padding:7px 0 7px 22px;font-size:13px;color:#3D4854">电路 · 嵌入式 · FPGA · 体系结构 · PCB</td></tr>
-<tr style="background:none"><td style="border:0;padding:7px 0;font-size:12.5px;white-space:nowrap;color:#94A0AE">软件</td><td style="border:0;padding:7px 0 7px 22px;font-size:13px;color:#3D4854">全栈 · App / 小程序 · 系统架构 · 云服务</td></tr>
-<tr style="background:none"><td style="border:0;padding:7px 0;font-size:12.5px;white-space:nowrap;color:#94A0AE">系统</td><td style="border:0;padding:7px 0 7px 22px;font-size:13px;color:#3D4854">IT 运维 · 解决方案售前 · 技术传播</td></tr>
+<tr style="background:none"><td style="border:0;background:none;padding:7px 0;font-size:12.5px;white-space:nowrap;color:#94A0AE">AI · ML</td><td style="border:0;background:none;padding:7px 0 7px 22px;font-size:13px;color:#3D4854">模型训练与部署调优 · 多模态 · Agent 工程</td></tr>
+<tr style="background:none"><td style="border:0;background:none;padding:7px 0;font-size:12.5px;white-space:nowrap;color:#94A0AE">硬件</td><td style="border:0;background:none;padding:7px 0 7px 22px;font-size:13px;color:#3D4854">电路 · 嵌入式 · FPGA · 体系结构 · PCB</td></tr>
+<tr style="background:none"><td style="border:0;background:none;padding:7px 0;font-size:12.5px;white-space:nowrap;color:#94A0AE">软件</td><td style="border:0;background:none;padding:7px 0 7px 22px;font-size:13px;color:#3D4854">全栈 · App / 小程序 · 系统架构 · 云服务</td></tr>
+<tr style="background:none"><td style="border:0;background:none;padding:7px 0;font-size:12.5px;white-space:nowrap;color:#94A0AE">系统</td><td style="border:0;background:none;padding:7px 0 7px 22px;font-size:13px;color:#3D4854">IT 运维 · 解决方案售前 · 技术传播</td></tr>
 </table>
 
 ---
@@ -92,9 +92,9 @@
 ### 轨迹
 
 <table>
-<tr style="background:none"><td style="border:0;padding:8px 0;font-size:12.5px;white-space:nowrap;color:#94A0AE">2015 — 2019</td><td style="border:0;padding:8px 0 8px 22px;font-size:13px;color:#3D4854"><b>西北工业大学</b> · 工程与科学思维的奠基之地</td></tr>
-<tr style="background:none"><td style="border:0;padding:8px 0;font-size:12.5px;white-space:nowrap;color:#94A0AE">2019 — 2026</td><td style="border:0;padding:8px 0 8px 22px;font-size:13px;color:#3D4854"><b>华为技术</b> · 研发工程师，一线六年，软硬结合与解决方案前沿</td></tr>
-<tr style="background:none"><td style="border:0;padding:8px 0;font-size:12.5px;white-space:nowrap;color:#94A0AE">现在 — ∞</td><td style="border:0;padding:8px 0 8px 22px;font-size:13px;color:#3D4854"><b>独立研发</b> · 把时间留给自己想做的项目</td></tr>
+<tr style="background:none"><td style="border:0;background:none;padding:8px 0;font-size:12.5px;white-space:nowrap;color:#94A0AE">2015 — 2019</td><td style="border:0;background:none;padding:8px 0 8px 22px;font-size:13px;color:#3D4854"><b>西北工业大学</b> · 工程与科学思维的奠基之地</td></tr>
+<tr style="background:none"><td style="border:0;background:none;padding:8px 0;font-size:12.5px;white-space:nowrap;color:#94A0AE">2019 — 2026</td><td style="border:0;background:none;padding:8px 0 8px 22px;font-size:13px;color:#3D4854"><b>华为技术</b> · 研发工程师，一线六年，软硬结合与解决方案前沿</td></tr>
+<tr style="background:none"><td style="border:0;background:none;padding:8px 0;font-size:12.5px;white-space:nowrap;color:#94A0AE">现在 — ∞</td><td style="border:0;background:none;padding:8px 0 8px 22px;font-size:13px;color:#3D4854"><b>独立研发</b> · 把时间留给自己想做的项目</td></tr>
 </table>
 
 ---
@@ -131,9 +131,9 @@
 对某一项能力、某个想法，或一次合作感兴趣——直接说。
 
 <table>
-<tr style="background:none"><td style="border:0;padding:7px 0;font-size:10px;letter-spacing:3px;white-space:nowrap;color:#94A0AE">MAIL</td><td style="border:0;padding:7px 0 7px 22px;font-size:13px"><code>liuang0307@foxmail.com</code></td></tr>
-<tr style="background:none"><td style="border:0;padding:7px 0;font-size:10px;letter-spacing:3px;white-space:nowrap;color:#94A0AE">WECHAT</td><td style="border:0;padding:7px 0 7px 22px;font-size:13px;color:#3D4854">《理工男的内心骄傲》</td></tr>
-<tr style="background:none"><td style="border:0;padding:7px 0;font-size:10px;letter-spacing:3px;white-space:nowrap;color:#94A0AE">ISSUE</td><td style="border:0;padding:7px 0 7px 22px;font-size:13px;color:#3D4854">每个仓库的 Issue 都开着，比私信快</td></tr>
+<tr style="background:none"><td style="border:0;background:none;padding:7px 0;font-size:10px;letter-spacing:3px;white-space:nowrap;color:#94A0AE">MAIL</td><td style="border:0;background:none;padding:7px 0 7px 22px;font-size:13px"><code>liuang0307@foxmail.com</code></td></tr>
+<tr style="background:none"><td style="border:0;background:none;padding:7px 0;font-size:10px;letter-spacing:3px;white-space:nowrap;color:#94A0AE">WECHAT</td><td style="border:0;background:none;padding:7px 0 7px 22px;font-size:13px;color:#3D4854">《理工男的内心骄傲》</td></tr>
+<tr style="background:none"><td style="border:0;background:none;padding:7px 0;font-size:10px;letter-spacing:3px;white-space:nowrap;color:#94A0AE">ISSUE</td><td style="border:0;background:none;padding:7px 0 7px 22px;font-size:13px;color:#3D4854">每个仓库的 Issue 都开着，比私信快</td></tr>
 </table>
 
 <br>
