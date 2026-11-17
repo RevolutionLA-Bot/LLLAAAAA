@@ -1,4 +1,4 @@
-<img src="https://gitcode.com/LLLAAAAA/LLLAAAAA/blob/main/assets/banner.svg?raw=true&v=6" width="100%" alt="刘昂 · RevolutionLA — AI / 硬件 / 云">
+<img src="assets/banner.svg" width="100%" alt="刘昂 · RevolutionLA — AI / 硬件 / 云">
 
 <br>
 
