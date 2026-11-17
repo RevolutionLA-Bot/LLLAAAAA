@@ -35,7 +35,7 @@
 <div style="border-left:2px solid #2FA97A;padding-left:14px">
 <div style="font-size:10px;letter-spacing:3px;opacity:.45">DSH PLUGIN</div>
 <div style="margin-top:6px;font-size:16px;font-weight:700">dsh-dream-skin</div>
-<div style="margin-top:6px;font-size:12.8px;opacity:.72">为 DeepSeek Harness 换一张克制、清透的脸。8 套 Mirage 主题、每用户强调色、主题包导入导出与分享链接。</div>
+<div style="margin-top:6px;font-size:12.8px;opacity:.72">皮肤多靠注入 CSS 硬改，宿主一升级就散。这里只走官方 token：8 套主题管材质，壁纸与强调色是随时可关的叠加层。宁可少做，也不碰安装包。</div>
 <div style="margin-top:8px;font-size:12px"><a href="https://gitcode.com/LLLAAAAA/dsh-dream-skin" style="color:inherit;text-decoration:none;opacity:.72">开源仓库 →</a></div>
 </div>
 </td>
@@ -43,7 +43,7 @@
 <div style="border-left:2px solid #2FA97A;padding-left:14px">
 <div style="font-size:10px;letter-spacing:3px;opacity:.45">ASCEND</div>
 <div style="margin-top:6px;font-size:16px;font-weight:700">AscendMate</div>
-<div style="margin-top:6px;font-size:12.8px;opacity:.72">昇腾部署易用一指禅：环境搭建、模型微调、推理部署、算子开发，把踩过的坑写成可以照着走的路。</div>
+<div style="margin-top:6px;font-size:12.8px;opacity:.72">昇腾资料散在十几个站点，讲能力，不讲从哪一步开始。手册按部署场景重排成一条能走完的路，另配助手 Skill 直接登机器排障。不做 API 全集。</div>
 <div style="margin-top:8px;font-size:12px"><a href="https://gitcode.com/LLLAAAAA/AscendMate" style="color:inherit;text-decoration:none;opacity:.72">开源仓库 →</a></div>
 </div>
 </td>
@@ -53,7 +53,7 @@
 <div style="border-left:2px solid #2FA97A;padding-left:14px">
 <div style="font-size:10px;letter-spacing:3px;opacity:.45">LOCAL AI</div>
 <div style="margin-top:6px;font-size:16px;font-weight:700">YuE2-Music-Workbench</div>
-<div style="margin-top:6px;font-size:12.8px;opacity:.72">本地 AI 音乐工作站：写歌、翻唱、RVC 换声、滚动歌词，全程离线，生成的东西留在自己硬盘上。</div>
+<div style="margin-top:6px;font-size:12.8px;opacity:.72">云端一分钟出歌，代价是歌、额度和模型都不归你。写词、写曲、演唱、逐字歌词全搬回本地，显卡跑得动跑显卡，跑不动退 CPU。慢一点，东西是自己的。</div>
 <div style="margin-top:8px;font-size:12px"><a href="https://gitcode.com/LLLAAAAA/YuE2-Music-Workbench" style="color:inherit;text-decoration:none;opacity:.72">开源仓库 →</a></div>
 </div>
 </td>
@@ -61,7 +61,7 @@
 <div style="border-left:2px solid #2FA97A;padding-left:14px">
 <div style="font-size:10px;letter-spacing:3px;opacity:.45">OPEN HARDWARE</div>
 <div style="margin-top:6px;font-size:16px;font-weight:700">OpenKidCar</div>
-<div style="margin-top:6px;font-size:12.8px;opacity:.72">小车「干杯一号」：电路、固件、结构件、上位机全程开源，父子俩一起把它装起来。</div>
+<div style="margin-top:6px;font-size:12.8px;opacity:.72">买来的童车是黑盒：能开，不能改。这辆给三岁儿子做的车，结构件、电路、固件、上位机全部开源，最后几颗螺丝由父子俩一起拧紧。</div>
 <div style="margin-top:8px;font-size:12px"><a href="https://gitcode.com/LLLAAAAA/OpenKidCar" style="color:inherit;text-decoration:none;opacity:.72">开源仓库 →</a></div>
 </div>
 </td>
