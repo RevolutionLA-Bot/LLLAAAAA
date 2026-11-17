@@ -1,4 +1,4 @@
-<img src="https://gitcode.com/LLLAAAAA/LLLAAAAA/blob/main/assets/banner.svg?raw=true&v=5" width="100%" alt="刘昂 · RevolutionLA — AI / 硬件 / 云">
+<img src="https://gitcode.com/LLLAAAAA/LLLAAAAA/blob/main/assets/banner.svg?raw=true&v=6" width="100%" alt="刘昂 · RevolutionLA — AI / 硬件 / 云">
 
 <br>
 
@@ -29,33 +29,41 @@
 
 ### 作品
 
-<table style="border-collapse:collapse">
+<table>
 <tr style="background:none">
-<td width="50%" valign="top" style="border:1px solid rgba(136,146,162,.32);background:none;padding:18px 20px">
+<td width="50%" valign="top" style="border:0;background:none;padding:0 30px 26px 0">
+<div style="border-left:2px solid #2FA97A;padding-left:14px">
 <div style="font-size:10px;letter-spacing:3px;opacity:.45">DSH PLUGIN</div>
-<div style="margin-top:7px;font-size:16px;font-weight:700">dsh-dream-skin</div>
-<div style="font-size:12.8px;margin-top:8px;opacity:.72">为 DeepSeek Harness 换一张克制、清透的脸。8 套 Mirage 主题、每用户强调色、主题包导入导出与分享链接。</div>
-<div style="margin-top:10px;font-size:12px"><a href="https://gitcode.com/LLLAAAAA/dsh-dream-skin" style="color:inherit;text-decoration:none;opacity:.72">开源仓库 →</a></div>
+<div style="margin-top:6px;font-size:16px;font-weight:700">dsh-dream-skin</div>
+<div style="margin-top:6px;font-size:12.8px;opacity:.72">为 DeepSeek Harness 换一张克制、清透的脸。8 套 Mirage 主题、每用户强调色、主题包导入导出与分享链接。</div>
+<div style="margin-top:8px;font-size:12px"><a href="https://gitcode.com/LLLAAAAA/dsh-dream-skin" style="color:inherit;text-decoration:none;opacity:.72">开源仓库 →</a></div>
+</div>
 </td>
-<td width="50%" valign="top" style="border:1px solid rgba(136,146,162,.32);background:none;padding:18px 20px">
+<td width="50%" valign="top" style="border:0;background:none;padding:0 0 26px 30px">
+<div style="border-left:2px solid #2FA97A;padding-left:14px">
 <div style="font-size:10px;letter-spacing:3px;opacity:.45">ASCEND</div>
-<div style="margin-top:7px;font-size:16px;font-weight:700">AscendMate</div>
-<div style="font-size:12.8px;margin-top:8px;opacity:.72">昇腾部署易用一指禅：环境搭建、模型微调、推理部署、算子开发，把踩过的坑写成可以照着走的路。</div>
-<div style="margin-top:10px;font-size:12px"><a href="https://gitcode.com/LLLAAAAA/AscendMate" style="color:inherit;text-decoration:none;opacity:.72">开源仓库 →</a></div>
+<div style="margin-top:6px;font-size:16px;font-weight:700">AscendMate</div>
+<div style="margin-top:6px;font-size:12.8px;opacity:.72">昇腾部署易用一指禅：环境搭建、模型微调、推理部署、算子开发，把踩过的坑写成可以照着走的路。</div>
+<div style="margin-top:8px;font-size:12px"><a href="https://gitcode.com/LLLAAAAA/AscendMate" style="color:inherit;text-decoration:none;opacity:.72">开源仓库 →</a></div>
+</div>
 </td>
 </tr>
 <tr style="background:none">
-<td width="50%" valign="top" style="border:1px solid rgba(136,146,162,.32);background:none;padding:18px 20px">
+<td width="50%" valign="top" style="border:0;background:none;padding:0 30px 0 0">
+<div style="border-left:2px solid #2FA97A;padding-left:14px">
 <div style="font-size:10px;letter-spacing:3px;opacity:.45">LOCAL AI</div>
-<div style="margin-top:7px;font-size:16px;font-weight:700">YuE2-Music-Workbench</div>
-<div style="font-size:12.8px;margin-top:8px;opacity:.72">本地 AI 音乐工作站：写歌、翻唱、RVC 换声、滚动歌词，全程离线，生成的东西留在自己硬盘上。</div>
-<div style="margin-top:10px;font-size:12px"><a href="https://gitcode.com/LLLAAAAA/YuE2-Music-Workbench" style="color:inherit;text-decoration:none;opacity:.72">开源仓库 →</a></div>
+<div style="margin-top:6px;font-size:16px;font-weight:700">YuE2-Music-Workbench</div>
+<div style="margin-top:6px;font-size:12.8px;opacity:.72">本地 AI 音乐工作站：写歌、翻唱、RVC 换声、滚动歌词，全程离线，生成的东西留在自己硬盘上。</div>
+<div style="margin-top:8px;font-size:12px"><a href="https://gitcode.com/LLLAAAAA/YuE2-Music-Workbench" style="color:inherit;text-decoration:none;opacity:.72">开源仓库 →</a></div>
+</div>
 </td>
-<td width="50%" valign="top" style="border:1px solid rgba(136,146,162,.32);background:none;padding:18px 20px">
+<td width="50%" valign="top" style="border:0;background:none;padding:0 0 0 30px">
+<div style="border-left:2px solid #2FA97A;padding-left:14px">
 <div style="font-size:10px;letter-spacing:3px;opacity:.45">OPEN HARDWARE</div>
-<div style="margin-top:7px;font-size:16px;font-weight:700">OpenKidCar</div>
-<div style="font-size:12.8px;margin-top:8px;opacity:.72">小车「干杯一号」：电路、固件、结构件、上位机全程开源，父子俩一起把它装起来。</div>
-<div style="margin-top:10px;font-size:12px"><a href="https://gitcode.com/LLLAAAAA/OpenKidCar" style="color:inherit;text-decoration:none;opacity:.72">开源仓库 →</a></div>
+<div style="margin-top:6px;font-size:16px;font-weight:700">OpenKidCar</div>
+<div style="margin-top:6px;font-size:12.8px;opacity:.72">小车「干杯一号」：电路、固件、结构件、上位机全程开源，父子俩一起把它装起来。</div>
+<div style="margin-top:8px;font-size:12px"><a href="https://gitcode.com/LLLAAAAA/OpenKidCar" style="color:inherit;text-decoration:none;opacity:.72">开源仓库 →</a></div>
+</div>
 </td>
 </tr>
 </table>
