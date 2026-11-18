@@ -101,7 +101,7 @@
 
 <table>
 <tr style="background:none"><td style="border:0;background:none;padding:8px 0;font-size:12.5px;white-space:nowrap;opacity:.5">2015 — 2019</td><td style="border:0;background:none;padding:8px 0 8px 22px;font-size:13px;opacity:.85"><b>西北工业大学</b> · 工程与科学思维的奠基之地</td></tr>
-<tr style="background:none"><td style="border:0;background:none;padding:8px 0;font-size:12.5px;white-space:nowrap;opacity:.5">2019 — 2026</td><td style="border:0;background:none;padding:8px 0 8px 22px;font-size:13px;opacity:.85"><b>华为技术</b> · 研发工程师，一线六年，软硬结合与解决方案前沿</td></tr>
+<tr style="background:none"><td style="border:0;background:none;padding:8px 0;font-size:12.5px;white-space:nowrap;opacity:.5">2019 — 2026</td><td style="border:0;background:none;padding:8px 0 8px 22px;font-size:13px;opacity:.85"><b>HUAWEI</b> 工程师，一线六年，软硬结合与解决方案前沿</td></tr>
 <tr style="background:none"><td style="border:0;background:none;padding:8px 0;font-size:12.5px;white-space:nowrap;opacity:.5">现在 — ∞</td><td style="border:0;background:none;padding:8px 0 8px 22px;font-size:13px;opacity:.85"><b>独立研发</b> · 把时间留给自己想做的项目</td></tr>
 </table>
 
