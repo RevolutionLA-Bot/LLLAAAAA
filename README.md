@@ -9,7 +9,7 @@
 
 </div>
 
-<p align="center"><sub>11 个开源仓库　·　4 条能力线　·　默认离线　·　六年一线研发</sub></p>
+<p align="center"><sub>18 个开源仓库　·　4 条能力线　·　默认离线　·　六年一线研发　·　同步维护于 <a href="https://github.com/RevolutionLA-Bot">GitHub</a></sub></p>
 
 ---
 
@@ -36,7 +36,7 @@
 <div style="font-size:10px;letter-spacing:3px;color:#8b949e">DSH PLUGIN</div>
 <div style="margin-top:6px;font-size:16px;font-weight:700">dsh-dream-skin</div>
 <div style="margin-top:6px;font-size:12.8px;color:#57606a">皮肤多靠注入 CSS 硬改，宿主一升级就散。这里只走官方 token：8 套主题管材质，壁纸与强调色是随时可关的叠加层。宁可少做，也不碰安装包。</div>
-<div style="margin-top:8px;font-size:12px"><a href="https://gitcode.com/LLLAAAAA/dsh-dream-skin" style="color:#57606a;text-decoration:none">开源仓库 →</a></div>
+<div style="margin-top:8px;font-size:12px"><a href="https://gitcode.com/LLLAAAAA/dsh-dream-skin" style="color:#57606a;text-decoration:none">开源仓库 →</a>　<a href="https://github.com/RevolutionLA-Bot/dsh-dream-skin" style="color:#57606a;text-decoration:none">GitHub →</a></div>
 </div>
 </td>
 <td width="50%" valign="top" style="border:0;background:none;vertical-align:top;padding:0 0 26px 30px">
@@ -44,7 +44,7 @@
 <div style="font-size:10px;letter-spacing:3px;color:#8b949e">ASCEND</div>
 <div style="margin-top:6px;font-size:16px;font-weight:700">AscendMate</div>
 <div style="margin-top:6px;font-size:12.8px;color:#57606a">昇腾资料散在十几个站点，讲能力，不讲从哪一步开始。手册重排成一条能走完的路，另配助手 Skill 直接登机器排障。不做 API 全集。</div>
-<div style="margin-top:8px;font-size:12px"><a href="https://gitcode.com/LLLAAAAA/AscendMate" style="color:#57606a;text-decoration:none">开源仓库 →</a></div>
+<div style="margin-top:8px;font-size:12px"><a href="https://gitcode.com/LLLAAAAA/AscendMate" style="color:#57606a;text-decoration:none">开源仓库 →</a>　<a href="https://github.com/RevolutionLA-Bot/AscendMate" style="color:#57606a;text-decoration:none">GitHub →</a></div>
 </div>
 </td>
 </tr>
@@ -54,7 +54,7 @@
 <div style="font-size:10px;letter-spacing:3px;color:#8b949e">LOCAL AI</div>
 <div style="margin-top:6px;font-size:16px;font-weight:700">YuE2-Music-Workbench</div>
 <div style="margin-top:6px;font-size:12.8px;color:#57606a">云端一分钟出歌，代价是歌和模型都不归你。写词、写曲、演唱、逐字歌词全搬回本地，跑不动就退 CPU。慢一点，东西是自己的。</div>
-<div style="margin-top:8px;font-size:12px"><a href="https://gitcode.com/LLLAAAAA/YuE2-Music-Workbench" style="color:#57606a;text-decoration:none">开源仓库 →</a></div>
+<div style="margin-top:8px;font-size:12px"><a href="https://gitcode.com/LLLAAAAA/YuE2-Music-Workbench" style="color:#57606a;text-decoration:none">开源仓库 →</a>　<a href="https://github.com/RevolutionLA-Bot/YuE2-Music-Workbench" style="color:#57606a;text-decoration:none">GitHub →</a></div>
 </div>
 </td>
 <td width="50%" valign="top" style="border:0;background:none;vertical-align:top;padding:0 0 0 30px">
@@ -62,13 +62,13 @@
 <div style="font-size:10px;letter-spacing:3px;color:#8b949e">OPEN HARDWARE</div>
 <div style="margin-top:6px;font-size:16px;font-weight:700">OpenKidCar</div>
 <div style="margin-top:6px;font-size:12.8px;color:#57606a">买来的童车是黑盒：能开，不能改。这辆给三岁儿子做的车，结构件、电路、固件、上位机全部开源，最后几颗螺丝由父子俩一起拧紧。</div>
-<div style="margin-top:8px;font-size:12px"><a href="https://gitcode.com/LLLAAAAA/OpenKidCar" style="color:#57606a;text-decoration:none">开源仓库 →</a></div>
+<div style="margin-top:8px;font-size:12px"><a href="https://gitcode.com/LLLAAAAA/OpenKidCar" style="color:#57606a;text-decoration:none">开源仓库 →</a>　<a href="https://github.com/RevolutionLA-Bot/OpenKidCar" style="color:#57606a;text-decoration:none">GitHub →</a></div>
 </div>
 </td>
 </tr>
 </table>
 
-<div style="margin:22px 0 4px;font-size:10px;letter-spacing:3.2px;color:#8b949e">其余 7 个仓库</div>
+<div style="margin:22px 0 4px;font-size:10px;letter-spacing:3.2px;color:#8b949e">其余 13 个仓库</div>
 
 <table>
 <tr style="background:none"><td style="border:0;background:none;padding:8px 0;font-size:13px"><a href="https://gitcode.com/LLLAAAAA/adversarial-review" style="color:inherit;text-decoration:none">adversarial-review</a></td><td style="border:0;background:none;padding:8px 0 8px 22px;font-size:12.5px;color:#6e7781">三方对抗式代码评审 Skill：敌意审查 → 独立审计 → 中立裁定</td></tr>
@@ -78,6 +78,12 @@
 <tr style="background:none"><td style="border:0;background:none;padding:8px 0;font-size:13px"><a href="https://gitcode.com/LLLAAAAA/MPMV" style="color:inherit;text-decoration:none">MPMV</a></td><td style="border:0;background:none;padding:8px 0 8px 22px;font-size:12.5px;color:#6e7781">一个离线 HTML 做完歌词打轴、播放器画面与视频导出</td></tr>
 <tr style="background:none"><td style="border:0;background:none;padding:8px 0;font-size:13px"><a href="https://gitcode.com/LLLAAAAA/shijing" style="color:inherit;text-decoration:none">shijing</a></td><td style="border:0;background:none;padding:8px 0 8px 22px;font-size:12.5px;color:#6e7781">诗经与四书：语料清洗 · 字频词频 · 上古音韵脚分析</td></tr>
 <tr style="background:none"><td style="border:0;background:none;padding:8px 0;font-size:13px"><a href="https://gitcode.com/LLLAAAAA/PowerToggle" style="color:inherit;text-decoration:none">PowerToggle</a></td><td style="border:0;background:none;padding:8px 0 8px 22px;font-size:12.5px;color:#6e7781">电源与性能模式切换</td></tr>
+<tr style="background:none"><td style="border:0;background:none;padding:8px 0;font-size:13px"><a href="https://gitcode.com/LLLAAAAA/nextless" style="color:inherit;text-decoration:none">nextless</a></td><td style="border:0;background:none;padding:8px 0 8px 22px;font-size:12.5px;color:#6e7781">Linux 离线语音输入（fcitx5）：按住说话，松开即上屏，模型本地运行</td></tr>
+<tr style="background:none"><td style="border:0;background:none;padding:8px 0;font-size:13px"><a href="https://gitcode.com/LLLAAAAA/SwiftCanvas" style="color:inherit;text-decoration:none">SwiftCanvas</a></td><td style="border:0;background:none;padding:8px 0 8px 22px;font-size:12.5px;color:#6e7781">本地运行的 Qwen-Image 生图工作台，低显存、中文友好、开箱即用</td></tr>
+<tr style="background:none"><td style="border:0;background:none;padding:8px 0;font-size:13px"><a href="https://gitcode.com/LLLAAAAA/hardware-product-development" style="color:inherit;text-decoration:none">hardware-product-development</a></td><td style="border:0;background:none;padding:8px 0 8px 22px;font-size:12.5px;color:#6e7781">硬件产品开发 Agent Skill：阶段门 + 可证伪验证，附 MiniCam 实战交付物</td></tr>
+<tr style="background:none"><td style="border:0;background:none;padding:8px 0;font-size:13px"><a href="https://gitcode.com/LLLAAAAA/wetype-ime-linux" style="color:inherit;text-decoration:none">wetype-ime-linux</a> <span style="font-size:11px;color:#8b949e">(fork)</span></td><td style="border:0;background:none;padding:8px 0 8px 22px;font-size:12.5px;color:#6e7781">微信输入法 WeType 的 fcitx5 插件</td></tr>
+<tr style="background:none"><td style="border:0;background:none;padding:8px 0;font-size:13px"><a href="https://gitcode.com/LLLAAAAA/RevolutionLA.github.io" style="color:inherit;text-decoration:none">RevolutionLA.github.io</a></td><td style="border:0;background:none;padding:8px 0 8px 22px;font-size:12.5px;color:#6e7781">个人主页源码：无框架、无构建的单页站点</td></tr>
+<tr style="background:none"><td style="border:0;background:none;padding:8px 0;font-size:13px"><a href="https://gitcode.com/LLLAAAAA/cann-ops-competitions" style="color:inherit;text-decoration:none">cann-ops-competitions</a> <span style="font-size:11px;color:#8b949e">(fork)</span></td><td style="border:0;background:none;padding:8px 0 8px 22px;font-size:12.5px;color:#6e7781">CANN 开源社区竞赛仓</td></tr>
 </table>
 
 ---
